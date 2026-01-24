@@ -1,0 +1,11 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="24" fill="#F1F5F9"/>
+  <rect x="72" y="72" width="496" height="336" rx="20" fill="#E2E8F0"/>
+  <path d="M222 290c18-36 46-54 84-54 26 0 48 7 66 22 22-22 49-33 82-33 40 0 73 18 98 55v68H222v-58Z" fill="#CBD5E1"/>
+  <circle cx="274" cy="196" r="42" fill="#CBD5E1"/>
+  <path d="M402 176h86c8 0 14 6 14 14v40c0 8-6 14-14 14h-86c-8 0-14-6-14-14v-40c0-8 6-14 14-14Z" fill="#CBD5E1"/>
+  <text x="320" y="430" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="18" fill="#64748B">
+    No image
+  </text>
+</svg>
+
