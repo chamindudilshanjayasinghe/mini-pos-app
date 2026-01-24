@@ -7,6 +7,7 @@ import {
   CreditCard,
   IceCream,
   LayoutGrid,
+  Loader2,
   Monitor,
   Search,
   ShoppingCart,
@@ -208,7 +209,10 @@ function PosScreenInner() {
         {/* Product Grid */}
         <main className="flex-1 overflow-y-auto p-4">
           {categoriesQuery.isLoading || itemsQuery.isLoading ? (
-            <div className="flex items-center justify-center text-slate-500 py-20">Loading...</div>
+            <div className="flex flex-col items-center justify-center text-slate-500 dark:text-slate-300 py-20 gap-3">
+              <Loader2 size={28} className="animate-spin" aria-hidden="true" />
+              <p className="font-medium">Loading items...</p>
+            </div>
           ) : categoriesQuery.error || itemsQuery.error ? (
             <div className="flex flex-col items-center justify-center text-slate-500 py-20">
               <p className="font-medium">Failed to load products.</p>
